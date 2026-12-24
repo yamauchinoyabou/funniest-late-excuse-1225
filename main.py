@@ -1,6 +1,6 @@
 from pathlib import Path
 
-EXCUSE = "Due at work at 8, at 7:45 I slipped the tow driver $20 to rush Gary's identical silver Honda Civic off the curb, then spotted my plate on the flatbed."
+EXCUSE = "Due in by 8:00, I slipped the tow driver $20 at 7:45 to rush Gary's identical silver Honda Civic off the curb, then watched the flatbed leave with my plate."
 
 
 def write_entry(text: str) -> None:
